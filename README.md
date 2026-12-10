@@ -23,7 +23,7 @@ An implementation of Deep Convolutional Generative Adversarial Networks (DCGAN) 
 ### Installation
 
 ```bash
-git clone https://github.com/saikaushhikp/GANs-4-MNIST.git
+git clone https://github.com/saikaushikp/GANs-4-MNIST.git
 cd GANs-4-MNIST
 pip install torch torchvision numpy matplotlib tqdm
 pip install torchsummary  # Optional
